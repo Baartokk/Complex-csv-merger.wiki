@@ -6,5 +6,5 @@ Welcome to the Complex-csv-merger wiki!
 * is using encoding 1250 for import and export
 
 # What it does:
-Creates csv file filled with data from multiple csv files in **path** directory. Input csv files need to have a header for this code to work correctly, but these headers can differ. In that case they will be merged.
+Creates csv file filled with data from multiple csv files in given directory. Input csv files need to have a header for this code to work correctly, but these headers can differ. In that case they will be merged.
 
