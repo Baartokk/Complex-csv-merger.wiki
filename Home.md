@@ -1,7 +1,7 @@
 Welcome to the Complex-csv-merger wiki!
 
 # Info:
-* python version: Python 3.6.X
+* python version: Python 3.6.x
 * external libs: csv, os, time
 * is using encoding 1250 for import and export
 
